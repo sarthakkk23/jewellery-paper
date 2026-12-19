@@ -1,6 +1,6 @@
 {
- "built": "2026-11-17",
- "pulse_month": "2026-11",
+ "built": "2026-12-19",
+ "pulse_month": "2026-12",
  "sources": {
   "gjepc_sez_booklet": {
    "name": "GJEPC, Gem & jewellery exports from SEZs (booklet, March 2025), Table 7, p. 34",
@@ -749,66 +749,66 @@
    "method": "Three latest months against the same months a year earlier"
   },
   "gold999_latest_close": {
-   "value": 140054.0,
-   "display": "₹1,40,054 per 10 g",
+   "value": 125271.0,
+   "display": "₹1,25,271 per 10 g",
    "unit": "Rs per 10 g",
-   "period": "2026-10-30",
+   "period": "2026-12-01",
    "source": "IBJA (ibjarates.com)",
    "method": "Latest PM rate"
   },
   "silver999_latest_close": {
-   "value": 181344.0,
-   "display": "₹1,81,344 per kg",
+   "value": 153350.0,
+   "display": "₹1,53,350 per kg",
    "unit": "Rs per kg",
-   "period": "2026-10-30",
+   "period": "2026-12-01",
    "source": "IBJA (ibjarates.com)",
    "method": "Latest PM rate"
   },
   "gold999_month_avg": {
-   "value": 145315.0,
-   "display": "₹1,45,315 per 10 g",
+   "value": 132790.0,
+   "display": "₹1,32,790 per 10 g",
    "unit": "Rs per 10 g",
-   "period": "2026-10",
+   "period": "2026-11",
    "source": "IBJA (ibjarates.com)",
-   "method": "Mean of 20 PM rates"
+   "method": "Mean of 18 PM rates"
   },
   "gold999_month_avg_change_yoy": {
-   "value": 18.7,
-   "display": "+18.7%",
+   "value": 7.6,
+   "display": "+7.6%",
    "unit": "%",
-   "period": "2026-10 against 2025-10",
+   "period": "2026-11 against 2025-11",
    "source": "IBJA (this year); RBI Handbook gold 995, converted to 999 (a year earlier)",
    "method": "Month average against the same month a year earlier"
   },
   "silver999_month_avg": {
-   "value": 208060.0,
-   "display": "₹2,08,060 per kg",
+   "value": 167964.0,
+   "display": "₹1,67,964 per kg",
    "unit": "Rs per kg",
-   "period": "2026-10",
+   "period": "2026-11",
    "source": "IBJA (ibjarates.com)",
-   "method": "Mean of 20 PM rates"
+   "method": "Mean of 18 PM rates"
   },
   "silver999_month_avg_change_yoy": {
-   "value": 33.5,
-   "display": "+33.5%",
+   "value": 8.4,
+   "display": "+8.4%",
    "unit": "%",
-   "period": "2026-10 against 2025-10",
-   "source": "IBJA (this year); RBI Handbook gold 995, converted to 999 (a year earlier)",
+   "period": "2026-11 against 2025-11",
+   "source": "IBJA (this year); RBI Handbook, Mumbai silver price (a year earlier)",
    "method": "Month average against the same month a year earlier"
   },
   "wedding_dates_next_3_months": {
    "value": 29.0,
    "display": "29 dates",
    "unit": "dates",
-   "period": "2026-12 to 2027-02",
+   "period": "2027-01 to 2027-03",
    "source": "Drik Panchang, set to Jaipur",
    "method": "Count of listed dates"
   },
   "wedding_dates_next_3_months_year_earlier": {
-   "value": 15.0,
-   "display": "15 dates",
+   "value": 20.0,
+   "display": "20 dates",
    "unit": "dates",
-   "period": "2025-12 to 2026-02",
+   "period": "2026-01 to 2026-03",
    "source": "Drik Panchang, set to Jaipur",
    "method": "Same months a year earlier"
   }
