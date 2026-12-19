@@ -780,6 +780,14 @@
    "source": "IBJA (this year); RBI Handbook gold 995, converted to 999 (a year earlier)",
    "method": "Month average against the same month a year earlier"
   },
+  "gold999_month_avg_change_mom": {
+   "value": -8.6,
+   "display": "−8.6%",
+   "unit": "%",
+   "period": "2026-11 against 2026-10",
+   "source": "IBJA (ibjarates.com)",
+   "method": "Month average against the month before"
+  },
   "silver999_month_avg": {
    "value": 167964.0,
    "display": "₹1,67,964 per kg",
@@ -795,6 +803,14 @@
    "period": "2026-11 against 2025-11",
    "source": "IBJA (this year); RBI Handbook, Mumbai silver price (a year earlier)",
    "method": "Month average against the same month a year earlier"
+  },
+  "silver999_month_avg_change_mom": {
+   "value": -19.3,
+   "display": "−19.3%",
+   "unit": "%",
+   "period": "2026-11 against 2026-10",
+   "source": "IBJA (ibjarates.com)",
+   "method": "Month average against the month before"
   },
   "wedding_dates_next_3_months": {
    "value": 29.0,

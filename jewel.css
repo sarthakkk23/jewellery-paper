@@ -96,3 +96,10 @@
 .jw-pb .market input { font: inherit; border: 0; background: var(--paper); min-height: 44px; padding: 0 10px; width: 100%; }
 .jw-pb .calc .tbl tr.is-current td, .jw-pb .calc .tbl tr.is-current th { background: var(--blush); }
 @media (prefers-reduced-motion: reduce) { .jw-pb .season-chart .bar .col { transition: none; } }
+
+/* This month: what the rates mean for one piece */
+.jw-calc .calc { display: grid; gap: 14px; align-content: start; background: var(--stone); padding: clamp(20px, 3vw, 36px); }
+.jw-calc .calc label { display: grid; gap: 6px; font-size: .9375rem; }
+.jw-calc .calc input, .jw-calc .calc select { font: inherit; border: 0; background: var(--paper); min-height: 48px; padding: 0 12px; width: 100%; }
+.jw-calc .calc-out { display: grid; gap: 6px; margin: 8px 0 0; }
+.jw-calc .calc-now { font-size: clamp(1.75rem, 1.2rem + 2vw, 2.75rem); letter-spacing: -0.03em; line-height: 1.05; }
